@@ -57,7 +57,7 @@ text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helve
 <text class="label-sm" x="411.2" y="348.0" text-anchor="middle">OCT</text>
 <path class="bar" d="M436.8,332.0 L436.8,274.4 Q436.8,270.4 440.8,270.4 L452.8,270.4 Q456.8,270.4 456.8,274.4 L456.8,332.0 Z"/>
 <text class="label-sm" x="446.8" y="348.0" text-anchor="middle">NOV</text>
-<path class="bar" d="M472.2,332.0 L472.2,306.0 Q472.2,302.0 476.2,302.0 L488.2,302.0 Q492.2,302.0 492.2,306.0 L492.2,332.0 Z"/>
+<path class="bar" d="M472.2,332.0 L472.2,309.8 Q472.2,305.8 476.2,305.8 L488.2,305.8 Q492.2,305.8 492.2,309.8 L492.2,332.0 Z"/>
 <text class="label-sm" x="482.2" y="348.0" text-anchor="middle">DEC*</text>
 <text class="data-sm" x="446.8" y="264.4" text-anchor="middle">73%</text>
 <text class="label" x="540.0" y="226.0">HOW THE YEAR WAS SPENT</text>
@@ -76,22 +76,22 @@ text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helve
 <text class="lang" x="40.0" y="417.0">Python</text>
 <rect class="track" x="160.0" y="411.0" width="300.0" height="6.0" rx="3"/>
 <path class="bar" d="M160.0,411.0 L457.0,411.0 Q460.0,411.0 460.0,414.0 L460.0,414.0 Q460.0,417.0 457.0,417.0 L160.0,417.0 Z"/>
-<text class="lang-val" x="500.0" y="417.0" text-anchor="end">65%</text>
+<text class="lang-val" x="500.0" y="417.0" text-anchor="end">64%</text>
 <text class="lang" x="40.0" y="434.0">TypeScript</text>
 <rect class="track" x="160.0" y="428.0" width="300.0" height="6.0" rx="3"/>
-<path class="bar" d="M160.0,428.0 L201.3,428.0 Q204.3,428.0 204.3,431.0 L204.3,431.0 Q204.3,434.0 201.3,434.0 L160.0,434.0 Z"/>
+<path class="bar" d="M160.0,428.0 L202.3,428.0 Q205.3,428.0 205.3,431.0 L205.3,431.0 Q205.3,434.0 202.3,434.0 L160.0,434.0 Z"/>
 <text class="lang-val" x="500.0" y="434.0" text-anchor="end">10%</text>
 <text class="lang" x="40.0" y="451.0">Swift</text>
 <rect class="track" x="160.0" y="445.0" width="300.0" height="6.0" rx="3"/>
-<path class="bar" d="M160.0,445.0 L184.3,445.0 Q187.3,445.0 187.3,448.0 L187.3,448.0 Q187.3,451.0 184.3,451.0 L160.0,451.0 Z"/>
-<text class="lang-val" x="500.0" y="451.0" text-anchor="end">6%</text>
+<path class="bar" d="M160.0,445.0 L191.6,445.0 Q194.6,445.0 194.6,448.0 L194.6,448.0 Q194.6,451.0 191.6,451.0 L160.0,451.0 Z"/>
+<text class="lang-val" x="500.0" y="451.0" text-anchor="end">7%</text>
 <text class="lang" x="40.0" y="468.0">HTML</text>
 <rect class="track" x="160.0" y="462.0" width="300.0" height="6.0" rx="3"/>
-<path class="bar" d="M160.0,462.0 L179.9,462.0 Q182.9,462.0 182.9,465.0 L182.9,465.0 Q182.9,468.0 179.9,468.0 L160.0,468.0 Z"/>
+<path class="bar" d="M160.0,462.0 L180.4,462.0 Q183.4,462.0 183.4,465.0 L183.4,465.0 Q183.4,468.0 180.4,468.0 L160.0,468.0 Z"/>
 <text class="lang-val" x="500.0" y="468.0" text-anchor="end">5%</text>
 <text class="lang" x="40.0" y="485.0">Rust</text>
 <rect class="track" x="160.0" y="479.0" width="300.0" height="6.0" rx="3"/>
-<path class="bar" d="M160.0,479.0 L172.4,479.0 Q175.4,479.0 175.4,482.0 L175.4,482.0 Q175.4,485.0 172.4,485.0 L160.0,485.0 Z"/>
+<path class="bar" d="M160.0,479.0 L172.7,479.0 Q175.7,479.0 175.7,482.0 L175.7,482.0 Q175.7,485.0 172.7,485.0 L160.0,485.0 Z"/>
 <text class="lang-val" x="500.0" y="485.0" text-anchor="end">3%</text>
 <text class="label-sm" x="540.0" y="396.0">BEST MONTH</text>
 <text class="ink" x="539.0" y="420.0" style="font-size:24px;font-weight:600;letter-spacing:-.6px">NOV</text>
