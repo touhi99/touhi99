@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" role="img" aria-labelledby="t" aria-describedby="d">
 <title id="t">touhi99 — a year in numbers</title>
-<desc id="d">58 active days (16% of the year), 2,174 contributions, 168 commits, 64 pull requests, 0 reviews, 3 issues, across 7 repositories.</desc>
+<desc id="d">58 active days (16% of the year), 2,186 contributions, 169 commits, 65 pull requests, 0 reviews, 2 issues, across 6 repositories.</desc>
 <style>
 text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-kerning:normal}
 .label{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:9.5px;letter-spacing:1.5px;fill:#6F675C}
@@ -27,18 +27,18 @@ text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helve
 <text class="label" x="40.0" y="40.0">A YEAR IN NUMBERS</text>
 <text class="label" x="840.0" y="40.0" text-anchor="end">touhi99 · SINCE 2016</text>
 <text class="label" x="40.0" y="76.0">CONTRIBUTIONS</text>
-<text class="ink" x="38.0" y="140.0" style="font-size:58px;font-weight:600;letter-spacing:-1.5px">2,174</text>
+<text class="ink" x="38.0" y="140.0" style="font-size:58px;font-weight:600;letter-spacing:-1.5px">2,186</text>
 <text class="muted" x="40.0" y="162.0" style="font-size:10.5px">in the last 365 days</text>
 <text class="label" x="420.0" y="76.0">PRIVATE WORK</text>
 <text class="ink" x="419.0" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">89%</text>
-<text class="muted" x="420.0" y="146.0" style="font-size:9px">of 2,174 contributions</text>
+<text class="muted" x="420.0" y="146.0" style="font-size:9px">of 2,186 contributions</text>
 <rect class="track" x="420.0" y="156.0" width="109.3" height="6.0" rx="3"/>
 <rect class="accent" x="420.0" y="156.0" width="97.4" height="6.0" rx="3"/>
 <text class="label" x="553.3" y="76.0">CURRENT STREAK</text>
-<text class="ink" x="552.3" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">36d</text>
+<text class="ink" x="552.3" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">37d</text>
 <text class="muted" x="553.3" y="146.0" style="font-size:9px">days in a row</text>
 <text class="label" x="686.7" y="76.0">LONGEST STREAK</text>
-<text class="ink" x="685.7" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">36d</text>
+<text class="ink" x="685.7" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">37d</text>
 <text class="muted" x="686.7" y="146.0" style="font-size:9px">this year</text>
 <line class="rule" x1="40.0" y1="200.0" x2="840.0" y2="200.0" stroke-width="1"/>
 <text class="label" x="40.0" y="226.0">DAYS ACTIVE BY MONTH</text>
@@ -67,14 +67,14 @@ text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helve
 <text class="data-sm" x="482.2" y="242.0" text-anchor="middle">100%</text>
 <text class="label" x="540.0" y="226.0">HOW THE YEAR WAS SPENT</text>
 <text class="label-sm" x="540.0" y="252.0">COMMITS</text>
-<text class="ink" x="539.0" y="282.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">168</text>
+<text class="ink" x="539.0" y="282.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">169</text>
 <text class="label-sm" x="696.0" y="252.0">PULL REQUESTS</text>
-<text class="ink" x="695.0" y="282.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">64</text>
+<text class="ink" x="695.0" y="282.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">65</text>
 <text class="label-sm" x="540.0" y="310.0">REVIEWS</text>
 <text class="ink" x="539.0" y="340.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">0</text>
 <text class="label-sm" x="696.0" y="310.0">ISSUES</text>
-<text class="ink" x="695.0" y="340.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">3</text>
-<text class="label-sm" x="540.0" y="358.0">ACROSS 7 REPOSITORIES</text>
+<text class="ink" x="695.0" y="340.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">2</text>
+<text class="label-sm" x="540.0" y="358.0">ACROSS 6 REPOSITORIES</text>
 <line class="rule" x1="40.0" y1="372.0" x2="840.0" y2="372.0" stroke-width="1"/>
 <text class="label" x="40.0" y="396.0">LANGUAGES BY PROJECT</text>
 <text class="label-sm" x="500.0" y="396.0" text-anchor="end">TOP 5 OF 14</text>
