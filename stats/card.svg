@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" role="img" aria-labelledby="t" aria-describedby="d">
 <title id="t">touhi99 — a year in numbers</title>
-<desc id="d">61 active days (17% of the year), 2,306 contributions, 179 commits, 74 pull requests, 0 reviews, 2 issues, across 6 repositories.</desc>
+<desc id="d">62 active days (17% of the year), 2,319 contributions, 184 commits, 79 pull requests, 0 reviews, 2 issues, across 6 repositories.</desc>
 <style>
 text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-kerning:normal}
 .label{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:9.5px;letter-spacing:1.5px;fill:#6F675C}
@@ -27,18 +27,18 @@ text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helve
 <text class="label" x="40.0" y="40.0">A YEAR IN NUMBERS</text>
 <text class="label" x="840.0" y="40.0" text-anchor="end">touhi99 · SINCE 2016</text>
 <text class="label" x="40.0" y="76.0">CONTRIBUTIONS</text>
-<text class="ink" x="38.0" y="140.0" style="font-size:58px;font-weight:600;letter-spacing:-1.5px">2,306</text>
+<text class="ink" x="38.0" y="140.0" style="font-size:58px;font-weight:600;letter-spacing:-1.5px">2,319</text>
 <text class="muted" x="40.0" y="162.0" style="font-size:10.5px">in the last 365 days</text>
 <text class="label" x="420.0" y="76.0">PRIVATE WORK</text>
-<text class="ink" x="419.0" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">89%</text>
-<text class="muted" x="420.0" y="146.0" style="font-size:9px">of 2,306 contributions</text>
+<text class="ink" x="419.0" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">88%</text>
+<text class="muted" x="420.0" y="146.0" style="font-size:9px">of 2,319 contributions</text>
 <rect class="track" x="420.0" y="156.0" width="109.3" height="6.0" rx="3"/>
-<rect class="accent" x="420.0" y="156.0" width="97.1" height="6.0" rx="3"/>
+<rect class="accent" x="420.0" y="156.0" width="96.7" height="6.0" rx="3"/>
 <text class="label" x="553.3" y="76.0">CURRENT STREAK</text>
-<text class="ink" x="552.3" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">40d</text>
+<text class="ink" x="552.3" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">41d</text>
 <text class="muted" x="553.3" y="146.0" style="font-size:9px">days in a row</text>
 <text class="label" x="686.7" y="76.0">LONGEST STREAK</text>
-<text class="ink" x="685.7" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">40d</text>
+<text class="ink" x="685.7" y="128.0" style="font-size:32px;font-weight:600;letter-spacing:-.8px">41d</text>
 <text class="muted" x="686.7" y="146.0" style="font-size:9px">this year</text>
 <line class="rule" x1="40.0" y1="200.0" x2="840.0" y2="200.0" stroke-width="1"/>
 <text class="label" x="40.0" y="226.0">DAYS ACTIVE BY MONTH</text>
@@ -67,9 +67,9 @@ text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helve
 <text class="data-sm" x="482.2" y="242.0" text-anchor="middle">100%</text>
 <text class="label" x="540.0" y="226.0">HOW THE YEAR WAS SPENT</text>
 <text class="label-sm" x="540.0" y="252.0">COMMITS</text>
-<text class="ink" x="539.0" y="282.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">179</text>
+<text class="ink" x="539.0" y="282.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">184</text>
 <text class="label-sm" x="696.0" y="252.0">PULL REQUESTS</text>
-<text class="ink" x="695.0" y="282.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">74</text>
+<text class="ink" x="695.0" y="282.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">79</text>
 <text class="label-sm" x="540.0" y="310.0">REVIEWS</text>
 <text class="ink" x="539.0" y="340.0" style="font-size:25px;font-weight:600;letter-spacing:-.6px">0</text>
 <text class="label-sm" x="696.0" y="310.0">ISSUES</text>
@@ -77,18 +77,18 @@ text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helve
 <text class="label-sm" x="540.0" y="358.0">ACROSS 6 REPOSITORIES</text>
 <line class="rule" x1="40.0" y1="372.0" x2="840.0" y2="372.0" stroke-width="1"/>
 <text class="label" x="40.0" y="396.0">LANGUAGES BY PROJECT</text>
-<text class="label-sm" x="500.0" y="396.0" text-anchor="end">TOP 5 OF 14</text>
+<text class="label-sm" x="500.0" y="396.0" text-anchor="end">TOP 5 OF 15</text>
 <text class="lang" x="40.0" y="417.0">Python</text>
 <rect class="track" x="160.0" y="411.0" width="300.0" height="6.0" rx="3"/>
 <path class="bar" d="M160.0,411.0 L457.0,411.0 Q460.0,411.0 460.0,414.0 L460.0,414.0 Q460.0,417.0 457.0,417.0 L160.0,417.0 Z"/>
 <text class="lang-val" x="500.0" y="417.0" text-anchor="end">64%</text>
 <text class="lang" x="40.0" y="434.0">TypeScript</text>
 <rect class="track" x="160.0" y="428.0" width="300.0" height="6.0" rx="3"/>
-<path class="bar" d="M160.0,428.0 L202.0,428.0 Q205.0,428.0 205.0,431.0 L205.0,431.0 Q205.0,434.0 202.0,434.0 L160.0,434.0 Z"/>
+<path class="bar" d="M160.0,428.0 L201.8,428.0 Q204.8,428.0 204.8,431.0 L204.8,431.0 Q204.8,434.0 201.8,434.0 L160.0,434.0 Z"/>
 <text class="lang-val" x="500.0" y="434.0" text-anchor="end">10%</text>
 <text class="lang" x="40.0" y="451.0">Swift</text>
 <rect class="track" x="160.0" y="445.0" width="300.0" height="6.0" rx="3"/>
-<path class="bar" d="M160.0,445.0 L190.7,445.0 Q193.7,445.0 193.7,448.0 L193.7,448.0 Q193.7,451.0 190.7,451.0 L160.0,451.0 Z"/>
+<path class="bar" d="M160.0,445.0 L190.6,445.0 Q193.6,445.0 193.6,448.0 L193.6,448.0 Q193.6,451.0 190.6,451.0 L160.0,451.0 Z"/>
 <text class="lang-val" x="500.0" y="451.0" text-anchor="end">7%</text>
 <text class="lang" x="40.0" y="468.0">HTML</text>
 <rect class="track" x="160.0" y="462.0" width="300.0" height="6.0" rx="3"/>
@@ -96,12 +96,12 @@ text{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helve
 <text class="lang-val" x="500.0" y="468.0" text-anchor="end">5%</text>
 <text class="lang" x="40.0" y="485.0">Rust</text>
 <rect class="track" x="160.0" y="479.0" width="300.0" height="6.0" rx="3"/>
-<path class="bar" d="M160.0,479.0 L173.2,479.0 Q176.2,479.0 176.2,482.0 L176.2,482.0 Q176.2,485.0 173.2,485.0 L160.0,485.0 Z"/>
+<path class="bar" d="M160.0,479.0 L173.4,479.0 Q176.4,479.0 176.4,482.0 L176.4,482.0 Q176.4,485.0 173.4,485.0 L160.0,485.0 Z"/>
 <text class="lang-val" x="500.0" y="485.0" text-anchor="end">3%</text>
 <text class="label-sm" x="540.0" y="396.0">BEST MONTH</text>
 <text class="ink" x="539.0" y="420.0" style="font-size:24px;font-weight:600;letter-spacing:-.6px">OCT</text>
 <text class="label-sm" x="696.0" y="396.0">LANGUAGES USED</text>
-<text class="ink" x="695.0" y="420.0" style="font-size:24px;font-weight:600;letter-spacing:-.6px">14</text>
+<text class="ink" x="695.0" y="420.0" style="font-size:24px;font-weight:600;letter-spacing:-.6px">15</text>
 <text class="label-sm" x="540.0" y="444.0">MOST IN ONE DAY</text>
 <text class="ink" x="539.0" y="468.0" style="font-size:24px;font-weight:600;letter-spacing:-.6px">318</text>
 <text class="label-sm" x="696.0" y="444.0">BUSIEST WEEKDAY</text>
